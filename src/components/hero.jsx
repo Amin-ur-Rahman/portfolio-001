@@ -11,8 +11,23 @@ export function Hero() {
     }
   };
 
+  // const handleViewResume = () => {
+  //   window.open("/resume.pdf", "_blank");
+  // };
+
   const handleViewResume = () => {
-    window.open("/resume.pdf", "_blank");
+    try {
+      const opened = window.open(
+        "/resume.pdf",
+        "_blank",
+        "noopener,noreferrer",
+      );
+      if (!opened) {
+        window.location.assign("/resume.pdf");
+      }
+    } catch {
+      window.location.assign("/resume.pdf");
+    }
   };
 
   return (
