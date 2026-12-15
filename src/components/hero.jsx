@@ -59,7 +59,10 @@ export function Hero() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            onClick={handleViewResume}
+            onClick={() => {
+              handleViewResume();
+              console.log("clicked resume");
+            }}
             className="my-5 flex items-center px-8 py-3 border-2 border-foreground rounded-full font-medium hover:bg-foreground hover:text-background transition-colors"
           >
             View CV

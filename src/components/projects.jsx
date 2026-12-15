@@ -6,6 +6,30 @@ import { AiOutlineClose, AiOutlineGithub, AiOutlineLink } from "react-icons/ai";
 
 const projects = [
   {
+    title: "FinTrack",
+    subtitle: "Personal finance management platform",
+    tags: ["DESIGN", "FRONTEND", "BACKEND"],
+    image: "/fin-track.png",
+    liveLink: "https://fin-track-client-h8p5.vercel.app/",
+    overview:
+      "FinTrack is a comprehensive personal finance management platform that helps users understand and control their money. Users can record transactions, track expenses by category, set monthly budget limits, and monitor savings goals. Smart insights analyze spending patterns and trigger budget alerts, while analytics charts give a clear visual picture of where the money goes.",
+    technologies:
+      "Next.js, Express.js, MongoDB, Tailwind CSS, TanStack Query, Chart.js, JWT",
+    links: {
+      client: "https://github.com/Amin-ur-Rahman/finTrack-client",
+      server: "https://github.com/Amin-ur-Rahman/finTrack-server-1",
+      live: "https://fin-track-client-h8p5.vercel.app/",
+    },
+    features: [
+      "Role-based dashboards",
+      "JWT authentication and secure transaction management",
+      "Category-wise expense tracking",
+      "Monthly budget limits with real-time budget alerts",
+      "Savings goal monitoring",
+      "Spending pattern insights with analytics charts",
+    ],
+  },
+  {
     title: "Style Decor",
     subtitle: "Decoration and event managing Platform",
     tags: ["DESIGN", "FRONTEND", "BACKEND"],
